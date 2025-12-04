@@ -3,14 +3,14 @@
   "version": "1.1.0",
   "description": "An AWS Lambda Function to resize/reduce images automatically",
   "config": {
-    "profile": "image-resize",
+    "profile": "lj-move",
     "region": "ap-southeast-1",
-    "s3bucket": "demo-resize-bucket",
+    "s3bucket": "move-bucket-dev",
     "memory": "1280",
     "timeout": "60",
-    "name": "image-resize", 
-    "role": "roleLambda",
-    "runtime": "nodejs14.x"
+    "name": "move-image-resizes", 
+    "role": "lambda-move-bucket",
+    "runtime": "nodejs18.x"
   },
   "scripts": {
     "deploy": "$(node scripts/deploy-command.js)",

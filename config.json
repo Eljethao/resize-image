@@ -1,18 +1,16 @@
 {
-    "bucket": "demo-resize-bucket",
+    "bucket": "move-bucket-dev",
     "resizes": [
         {
             "size": 300,
-            "directory": "../resized/small",
-            "acl": "public-read",
+            "directory": "resized/small",
             "cacheControl": "public, max-age=31536000",
             "quality": 90,
             "keepExtension": true
         },
         {
             "size": 900,
-            "directory": "../resized/medium",
-            "acl": "public-read",
+            "directory": "resized/medium",
             "cacheControl": "public, max-age=31536000",
             "quality": 80,
             "keepExtension": true
